@@ -22,7 +22,7 @@ I build iOS and Android applications, from architecture and data flows to perfor
 
 ### Al-Mathani — reading, memorization, and offline data
 
-[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Company website — Tafsir Center](https://tafsir.net/) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=online.almathani.almathaniapp)
+[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> App website](https://almathani.online) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=online.almathani.almathaniapp)
 
 - **Rendering:** reduced p95 raster frame time during pen drawing from **35.6 ms to 3.8 ms** in Pixel 5 profile benchmarks; shipped the improvements to users.
 - **App size:** reduced the arm64 release APK by **14.9%**, from **115.6 MB to 98.4 MB**, through lossless asset compression while preserving offline functionality.
@@ -44,7 +44,7 @@ Implemented and shipped property discovery, messaging, and investment dashboards
 
 - **Barakah: Surah Al-Baqarah** — [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/barakah-surah-al-baqarah/id6757390094) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=net.tafsir.albaqarahapp)
 - **The Social App** — [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=net.thesocialapp.consumer)
-- **Klokbox** — [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/klokbox-the-1-happiness-app/id1611328703)
+- **Klokbox** — [<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Website](https://www.klokbox.com) · [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/klokbox-the-1-happiness-app/id1611328703)
 
 ## Public code to explore
 
@@ -55,7 +55,7 @@ My professional application source is private. These public package adaptations 
 
 ## Engineering toolkit
 
-[<img src="assets/icons/flutter.svg" width="18" height="18" alt="" /> Flutter](https://flutter.dev/) · [<img src="assets/icons/dart.svg" width="18" height="18" alt="" /> Dart](https://dart.dev/) · [<img src="assets/icons/firebase.svg" width="18" height="18" alt="" /> Firebase](https://firebase.google.com/) · [<img src="assets/icons/sqlite.svg" width="18" height="18" alt="" /> SQLite](https://www.sqlite.org/) · [<img src="assets/icons/ios.svg" width="18" height="18" alt="" /> iOS](https://www.apple.com/ios/) · [<img src="assets/icons/android.svg" width="18" height="18" alt="" /> Android](https://www.android.com/) · [<img src="assets/icons/githubactions.svg" width="18" height="18" alt="" /> GitHub Actions](https://github.com/features/actions)
+[<img src="assets/icons/flutter.svg" width="18" height="18" alt="" /> Flutter](https://flutter.dev/) · [<img src="assets/icons/dart.svg" width="18" height="18" alt="" /> Dart](https://dart.dev/) · [<img src="assets/icons/firebase.svg" width="18" height="18" alt="" /> Firebase](https://firebase.google.com/) · [<img src="assets/icons/sqlite.svg" width="18" height="18" alt="" /> SQLite](https://www.sqlite.org/) · [<img src="assets/icons/apple.svg" width="18" height="18" alt="" /> iOS](https://www.apple.com/ios/) · [<img src="assets/icons/android.svg" width="18" height="18" alt="" /> Android](https://www.android.com/) · [<img src="assets/icons/githubactions.svg" width="18" height="18" alt="" /> GitHub Actions](https://github.com/features/actions)
 
 - **Architecture:** BLoC, Provider, repositories and use cases
 - **Data and APIs:** Firestore, REST APIs, OpenAPI
