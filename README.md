@@ -1,194 +1,70 @@
-<h1 align="center">Khader A. Murtaja</h1>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Software+Engineer+·+Flutter+Engineer;Mobile+App+Craftsman;&center=true&width=700&height=50"></a>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=KhaderMurtaja&label=Profile%20views&color=0e75b6&style=flat" alt="views"/>
-  <img src="https://img.shields.io/github/followers/KhaderMurtaja?label=Followers&style=flat" alt="followers"/>
-  <img src="https://img.shields.io/github/stars/KhaderMurtaja?affiliations=OWNER%2CCOLLABORATOR&style=flat" alt="stars"/>
-  <img src="https://img.shields.io/badge/Origin-Palestine-2ea44f?style=flat" alt="origin-palestine"/>
-  <img src="https://img.shields.io/badge/Based_in-Egypt-red?style=flat" alt="based-in-egypt"/>
-  <img src="https://img.shields.io/badge/Timezone-GMT%2B2-informational?style=flat" alt="timezone"/>
-</p>
-
-<p align="center">
-🚀 I build delightful, performant mobile experiences with Flutter, powered by Firebase, Practical Flutter Architecture (PFA) and Clean Architecture. I care about elegant UI, resilient state management, and maintainable codebases.
-</p>
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-@KhaderMurtaja-black?style=for-the-badge&logo=github)](https://github.com/KhaderMurtaja)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khader-murtaja/)
-[![X Follow](https://img.shields.io/badge/Follow%20on%20X-FOLLOW-black?style=for-the-badge&logo=x&logoColor=white&labelColor=2f2f2f)](https://x.com/MurtajaKhader)
-[![Email](https://img.shields.io/badge/Email-khadermurtaja1%40gmail.com-red?style=for-the-badge&logo=gmail)](mailto:khadermurtaja1@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](http://wa.me/201158292885)
-
-</div>
-
-<br/>
-
-<!-- Palestine flag (dot matrix) -->
-<p align="center" style="margin:0; line-height:0;">
-  <img src="assets/palestine-dot-flag.svg" alt="Palestine flag made of dots" style="max-width:100%; display:block; margin:0;"/>
-</p>
-<p align="center">
-  <img src="assets/free-palestine-banner.svg" alt="Gaza is bleeding — End the genocide. Free Palestine."/>
-</p>
-
-## 🧭 About Me
-
-- 🔭 Currently focused on: Flutter, Dart, Firebase
-- 🌱 Learning next: System Design.
-- 💡 Interests: System Design.
-- 🤝 Open to: Collaborations, mentoring, speaking, and freelance opportunities
-- ⚡ Fun fact: I'm always hungry
-  
-
-## 🧰 Tech Stack
-
 <p>
-  <!-- Core Technologies -->
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge"/>
-
-  <!-- State Management & Architecture -->
-  <img src="https://img.shields.io/badge/BLoC-0D47A1?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Provider-009688?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MVVM-4B8BF5?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Clean%20Architecture-2C3E50?style=for-the-badge"/>
-
-  <!-- Platform & Features -->
-  <img src="https://img.shields.io/badge/Push%20Notifications-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/WebSocket-4CAF50?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/In--App%20Purchases-8E44AD?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Google%20Pay-1A73E8?style=for-the-badge&logo=googlepay&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apple%20Pay-000000?style=for-the-badge&logo=applepay&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white"/>
-  <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TestFlight-0D96F6?style=for-the-badge"/>
-
-  <!-- DevOps & Quality -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitFlow-2684FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CI%2FCD%20(Codemagic)-2F8CBB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-
-  <!-- Engineering Practices -->
-  <img src="https://img.shields.io/badge/OOP-333333?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Performance%20Optimization-2ECC71?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Code%20Review-34495E?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Requirements%20Analysis-7F8C8D?style=for-the-badge"/>
+  <img src="assets/palestine-dot-flag.svg" width="160" alt="Palestine flag made of dots" />
+  <br />
+  <img src="assets/free-palestine-banner.svg" width="520" alt="Gaza is bleeding — End the genocide. Free Palestine." />
 </p>
 
+**From Gaza, Palestine · Now based in Cairo, Egypt**
 
-## 🗂️ Table of Contents
+# Khader Murtaja
 
-- [Highlights](#-highlights)
-- [Professional Experience](#-professional-experience)
-- [Education](#-education)
-- [Skills](#-skills)
-- [Certifications](#-certifications)
-- [Volunteer](#-volunteer)
-- [Publications](#-publications)
-- [GitHub Stats](#-github-stats)
-- [Trophies](#-trophies)
-- [Connect](#-connect)
+**Senior Mobile Engineer · Flutter & Dart**
 
+I build iOS and Android applications, from architecture and data flows to performance profiling and release. My work includes offline-first readers, expense management, property discovery, and messaging.
 
-## ✨ Highlights
+**Open to remote mobile engineering roles**
 
-- 📱 End-to-end Flutter app development: ideation → release (iOS/Android)
-- 🔐 Auth, realtime sync, and cloud storage with Firebase
-- 🧪 Unit, widget, and integration testing for reliability
-- 🚀 Performance-focused UI with animations and responsive layouts
-- 🧩 Modular, maintainable codebases using Clean Architecture principles
+[<img src="assets/icons/linkedin.svg" width="16" height="16" alt="" /> LinkedIn](https://www.linkedin.com/in/khader-murtaja/) · [<img src="assets/icons/gmail.svg" width="16" height="16" alt="" /> Gmail](mailto:khadermurtaja1@gmail.com) · [<img src="assets/icons/whatsapp.svg" width="16" height="16" alt="" /> WhatsApp](https://wa.me/201158292885)
 
+[Selected work](#selected-engineering-work) · [More apps](#more-apps) · [Public code](#public-code-to-explore) · [Toolkit](#engineering-toolkit) · [Writing](#writing)
 
-## 💼 Professional Experience
+## Selected engineering work
 
-### [Enfaq](https://enfaq.com.sa/en/) — Senior Flutter Engineer (Remote · Riyadh, Saudi Arabia) · Apr 2025 – Jul 2025
+### Al-Mathani — reading, memorization, and offline data
 
-### [Prosway](https://prosway.com/) — Senior Flutter Engineer (Remote · Memphis, TN, USA) · Aug 2024 – Apr 2025
+[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Company website — Tafsir Center](https://tafsir.net/) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=online.almathani.almathaniapp)
 
-### [UMRA Tech](https://www.umratech.com) — Flutter Engineer (Remote · Washington, D.C., USA) · Dec 2022 – Sep 2024
+- **Rendering:** reduced p95 raster frame time during pen drawing from **35.6 ms to 3.8 ms** in Pixel 5 profile benchmarks; shipped the improvements to users.
+- **App size:** reduced the arm64 release APK by **14.9%**, from **115.6 MB to 98.4 MB**, through lossless asset compression while preserving offline functionality.
+- **Synchronization:** designed and shipped offline-first synchronization with conflict resolution and deletion tracking across devices.
 
-### [The Social App](https://play.google.com/store/apps/details?id=net.thesocialapp.consumer&pcampaignid=web_share) — Flutter Engineer (Remote · Washington, D.C., USA) · Sep 2021 – Jun 2023
+### Enfaq — expense-management MVP
 
-### [Klokbox](https://klokbox.com) — Flutter Engineer (Remote · Killarney, Ireland) · Jun 2021 – Aug 2021
+[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Company website](https://enfaq.com.sa/en/) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=com.enfaq.mobileapp)
 
+Led the Flutter MVP's architecture and implementation from scratch through testing and publication, integrating backend services through OpenAPI-generated clients.
 
-## 🎓 Education
+### Prosway — property discovery and real-time messaging
 
-[Al-Azhar University](https://www.alazhar.edu.ps/eng/) — Gaza, Palestine
-Bachelor of Software Engineering · Sep 2014 – Present
+[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Company website — now Ownerfi](https://prosway.com/)
 
-- Strong foundation in software design, programming, data structures, algorithms, and SDLC
+Implemented and shipped property discovery, messaging, and investment dashboards in Flutter, with Clean Architecture and BLoC. My work also included property pagination, image messaging, and notification integration.
 
+## More apps
 
-## 🛠️ Skills
+- **Barakah: Surah Al-Baqarah** — [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/barakah-surah-al-baqarah/id6757390094) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=net.tafsir.albaqarahapp)
+- **The Social App** — [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=net.thesocialapp.consumer)
+- **Klokbox** — [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/klokbox-the-1-happiness-app/id1611328703)
 
-Flutter · Dart · Git · GitFlow · GitHub · Version Control · Mobile Application Development · REST APIs · Firebase · State Management · Push Notifications · Clean Architecture · Agile · MVVM · WebSocket · In-App Purchase · Google Pay · Apple Pay · Google Play · Apple Store · TestFlight · OOP · Performance Optimization · CI/CD (CodeMagic) · Code Review · Teamwork · Continuous Improvement · Communication · Attention to Detail · Problem Solving · Requirements Analysis
+## Public code to explore
 
+My professional application source is private. These public package adaptations show specific contributions you can inspect.
 
-## 📜 Certifications
+- **[Flutter onboarding controls](https://github.com/KhaderMurtaja/flutter_showcaseview)** — a historical fork of [Simform's ShowcaseView](https://github.com/SimformSolutionsPvtLtd/showcaseview). I added skip controls and callback handling. [Review my changes](https://github.com/KhaderMurtaja/flutter_showcaseview/commit/feb3d54d34f03cd627eabeb918730ce325d7a0d0).
+- **[AR plugin compatibility](https://github.com/KhaderMurtaja/native_ar_viewer)** — a fork of [Native AR Viewer](https://github.com/sikandernoori/native_ar_viewer). I updated Android namespace configuration and Dart/Flutter dependency constraints. [Review my changes](https://github.com/KhaderMurtaja/native_ar_viewer/commit/5f04247a66b62452f64b527644954c53337761d2).
 
-- [Introduction to AWS](https://verify.acloud.guru/4C4FFC6C4E94) — A Cloud Guru | Pluralsight · Oct 05, 2023 · Credential ID: 4C4FFC6C4E94
-- [Introduction to Cloud Computing](https://verify.acloud.guru/CEA01C72DD1D) — A Cloud Guru | Pluralsight · Jul 24, 2023 · Credential ID: CEA01C72DD1D
+## Engineering toolkit
 
+[<img src="assets/icons/flutter.svg" width="18" height="18" alt="" /> Flutter](https://flutter.dev/) · [<img src="assets/icons/dart.svg" width="18" height="18" alt="" /> Dart](https://dart.dev/) · [<img src="assets/icons/firebase.svg" width="18" height="18" alt="" /> Firebase](https://firebase.google.com/) · [<img src="assets/icons/sqlite.svg" width="18" height="18" alt="" /> SQLite](https://www.sqlite.org/) · [<img src="assets/icons/ios.svg" width="18" height="18" alt="" /> iOS](https://www.apple.com/ios/) · [<img src="assets/icons/android.svg" width="18" height="18" alt="" /> Android](https://www.android.com/) · [<img src="assets/icons/githubactions.svg" width="18" height="18" alt="" /> GitHub Actions](https://github.com/features/actions)
 
-## 🤝 Volunteer
+- **Architecture:** BLoC, Provider, repositories and use cases
+- **Data and APIs:** Firestore, REST APIs, OpenAPI
+- **Quality and delivery:** device profiling, unit and widget tests, iOS and Android releases
 
-[Gaza Sky Geeks](https://gazaskygeeks.com) — Gaza Strip — Code Mentor · Jul 2018 – Dec 2018
-- Supported the local tech ecosystem via Gaza’s first startup accelerator; helped launch and grow startups
-- Taught HTML, CSS, JS fundamentals; prepared lesson plans and delivered engaging sessions
-- Mentored students to overcome challenges and improve coding skills
-- Organized community workshops to promote tech literacy and engagement
+## Writing
 
-
-## ✍️ Publications
-
-- [Manage the State via ChangeNotifier and ListenableBuilder](https://medium.com/@khadermurtaja1/manage-the-state-via-changenotifier-and-listenablebuilder-ed181de67ad8) — Medium — May 21, 2024
-
-## 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=KhaderMurtaja&show_icons=true&theme=tokyonight" alt="stats"/>
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhaderMurtaja&theme=tokyonight&layout=compact" alt="top-langs"/>
-</p>
-
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KhaderMurtaja&theme=tokyonight" alt="profile-details"/>
-</p>
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KhaderMurtaja&theme=tokyo-night&custom_title=Contribution%20Graph" alt="activity-graph"/>
-</p>
-
-<p>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
-</p>
-
-
-## 🏆 Trophies
-
-<p align="center"> 
-  <img src="https://github-profile-trophy.vercel.app/?username=KhaderMurtaja&theme=algolia&row=1&column=7"/>
-</p>
-
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="snake"/>
-</p>
+[Manage the State via ChangeNotifier and ListenableBuilder](https://medium.com/@khadermurtaja1/manage-the-state-via-changenotifier-and-listenablebuilder-ed181de67ad8) — a practical Flutter state-management walkthrough.
 
 ---
 
-<p align="center">
-  Made with ❤️ by Khader Murtaja · If you like my work, consider giving a ⭐ to my repositories!
-</p>
+[<img src="assets/icons/x.svg" width="16" height="16" alt="" /> Find me on X](https://x.com/MurtajaKhader).
