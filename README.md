@@ -20,31 +20,31 @@ I build iOS and Android applications, from architecture and data flows to perfor
 
 ## Selected engineering work
 
-### Al-Mathani — reading, memorization, and offline data
+### <img src="assets/apps/al-mathani.png" width="32" height="32" align="center" alt="" />&nbsp; Al-Mathani — reading, memorization, and offline data
 
-[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> App website](https://almathani.online) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=online.almathani.almathaniapp)
+[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Website](https://almathani.online) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=online.almathani.almathaniapp)
 
 - **Rendering:** reduced p95 raster frame time during pen drawing from **35.6 ms to 3.8 ms** in Pixel 5 profile benchmarks; shipped the improvements to users.
 - **App size:** reduced the arm64 release APK by **14.9%**, from **115.6 MB to 98.4 MB**, through lossless asset compression while preserving offline functionality.
 - **Synchronization:** designed and shipped offline-first synchronization with conflict resolution and deletion tracking across devices.
 
-### Enfaq — expense-management MVP
+### <img src="assets/apps/enfaq.png" width="32" height="32" align="center" alt="" />&nbsp; Enfaq — expense-management MVP
 
-[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Company website](https://enfaq.com.sa/en/) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=com.enfaq.mobileapp)
+[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Website](https://enfaq.com.sa/en/) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=com.enfaq.mobileapp)
 
 Led the Flutter MVP's architecture and implementation from scratch through testing and publication, integrating backend services through OpenAPI-generated clients.
 
-### Prosway — property discovery and real-time messaging
+### <img src="assets/apps/prosway.png" width="32" height="32" align="center" alt="" />&nbsp; Prosway — property discovery and real-time messaging
 
-[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Company website — now Ownerfi](https://prosway.com/)
+[<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Website](https://prosway.com/) — now Ownerfi
 
 Implemented and shipped property discovery, messaging, and investment dashboards in Flutter, with Clean Architecture and BLoC. My work also included property pagination, image messaging, and notification integration.
 
 ## More apps
 
-- **Barakah: Surah Al-Baqarah** — [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/barakah-surah-al-baqarah/id6757390094) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=net.tafsir.albaqarahapp)
-- **The Social App** — [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=net.thesocialapp.consumer)
-- **Klokbox** — [<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Website](https://www.klokbox.com) · [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/klokbox-the-1-happiness-app/id1611328703)
+- <img src="assets/apps/barakah.png" width="32" height="32" align="center" alt="" />&nbsp; **Barakah: Surah Al-Baqarah** — [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/barakah-surah-al-baqarah/id6757390094) · [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=net.tafsir.albaqarahapp)
+- <img src="assets/apps/the-social-app.png" width="32" height="32" align="center" alt="" />&nbsp; **The Social App** — [<img src="assets/icons/googleplay.svg" width="16" height="16" alt="" /> Google Play](https://play.google.com/store/apps/details?id=net.thesocialapp.consumer)
+- <img src="assets/apps/klokbox.png" width="32" height="32" align="center" alt="" />&nbsp; **Klokbox** — [<img src="assets/icons/globe.svg" width="16" height="16" alt="" /> Website](https://www.klokbox.com) · [<img src="assets/icons/appstore.svg" width="16" height="16" alt="" /> App Store](https://apps.apple.com/us/app/klokbox-the-1-happiness-app/id1611328703)
 
 ## Public code to explore
 
